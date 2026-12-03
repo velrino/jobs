@@ -1,0 +1,31 @@
+{
+  "company": "SoftExpert",
+  "job_title": "Engenheiro(a) de Software Júnior (Python/Node.js/IA/automação)",
+  "location": "Brazil",
+  "summary": "Develop Python or Node.js solutions and automate tasks with AWS services and databases.",
+  "requirements": "Basic programming, REST integrations and SQL or NoSQL. Personal and academic projects count.",
+  "compensation": "Salary range not disclosed.",
+  "conditions": "Applications are scheduled to close on 2026-12-31.",
+  "source_url": "https://softexpert.gupy.io/jobs/12966996",
+  "source_key": "gupy:softexpert:12966996",
+  "published_on": "2026-12-01",
+  "last_checked": "2026-12-03",
+  "role": [
+    "engineering"
+  ],
+  "specialty": [
+    "unspecified"
+  ],
+  "level": [
+    "junior"
+  ],
+  "work": [
+    "remote"
+  ],
+  "type": [
+    "permanent"
+  ],
+  "region": [
+    "brazil"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "company": "Zallpy Digital",
+  "job_title": "Pessoa Data Scientist PL",
+  "location": "Brazil",
+  "summary": "Develop inventory forecasting models to improve replenishment decisions.",
+  "requirements": "Exploratory analysis, feature engineering, predictive modeling and model evaluation.",
+  "compensation": "Salary range not disclosed.",
+  "conditions": "The posting lists PJ and cooperative engagement options. Working hours unspecified.",
+  "source_url": "https://zallpy.inhire.app/vagas/b7c3bf21-a34a-4c99-8962-07257ed5f7a7/pessoa-data-scientist-pl",
+  "source_key": "inhire:zallpy:b7c3bf21-a34a-4c99-8962-07257ed5f7a7",
+  "published_on": "2026-11-27",
+  "last_checked": "2026-12-03",
+  "role": [
+    "data"
+  ],
+  "specialty": [
+    "ai-ml"
+  ],
+  "level": [
+    "mid"
+  ],
+  "work": [
+    "remote"
+  ],
+  "type": [
+    "contract"
+  ],
+  "region": [
+    "brazil"
+  ]
+}

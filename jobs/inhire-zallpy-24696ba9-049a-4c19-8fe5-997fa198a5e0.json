@@ -1,0 +1,31 @@
+{
+  "company": "Zallpy Digital",
+  "job_title": "Pessoa Arquiteta de Software Java SR",
+  "location": "Brazil",
+  "summary": "Design event-driven Java services and document their architecture using the C4 model.",
+  "requirements": "Java 17 or later, Spring, microservices and message brokers such as Kafka or RabbitMQ.",
+  "compensation": "Salary range not disclosed.",
+  "conditions": "The posting lists PJ and cooperative engagement options. Working hours unspecified.",
+  "source_url": "https://zallpy.inhire.app/vagas/24696ba9-049a-4c19-8fe5-997fa198a5e0/pessoa-arquiteta-de-software-java-sr",
+  "source_key": "inhire:zallpy:24696ba9-049a-4c19-8fe5-997fa198a5e0",
+  "published_on": "2026-12-02",
+  "last_checked": "2026-12-03",
+  "role": [
+    "engineering"
+  ],
+  "specialty": [
+    "architecture"
+  ],
+  "level": [
+    "senior"
+  ],
+  "work": [
+    "remote"
+  ],
+  "type": [
+    "contract"
+  ],
+  "region": [
+    "brazil"
+  ]
+}

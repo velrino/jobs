@@ -1,0 +1,31 @@
+{
+  "company": "Fren One",
+  "job_title": "Back-end Engineer (Python)",
+  "location": "South America, Central America, Mexico, Puerto Rico, Cuba or Dominican Republic",
+  "summary": "Build asynchronous Python services, APIs and product integrations.",
+  "requirements": "Python, FastAPI or equivalent, asynchronous programming and conversational English.",
+  "compensation": "USD 2,500–4,000 per month.",
+  "conditions": "Part of the selection process takes place in English.",
+  "source_url": "https://www.getonbrd.com/jobs/programming/backend-engineer-python-fren-one-remote",
+  "source_key": "getonbrd:fren-one:backend-engineer-python-fren-one-remote",
+  "published_on": "2026-12-01",
+  "last_checked": "2026-12-03",
+  "role": [
+    "engineering"
+  ],
+  "specialty": [
+    "backend"
+  ],
+  "level": [
+    "unspecified"
+  ],
+  "work": [
+    "remote"
+  ],
+  "type": [
+    "full-time"
+  ],
+  "region": [
+    "brazil"
+  ]
+}

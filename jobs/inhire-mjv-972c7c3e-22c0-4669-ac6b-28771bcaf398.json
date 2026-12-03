@@ -1,0 +1,31 @@
+{
+  "company": "MJV INNOVATION",
+  "job_title": "Desenvolvedor Full Stack .NET (Angular)",
+  "location": "Brazil",
+  "summary": "Build web applications using .NET and Angular and integrate backend services with SQL Server.",
+  "requirements": "Senior C# and ASP.NET experience, Angular 17 or later, SQL Server and microservices.",
+  "compensation": "Salary range not disclosed.",
+  "conditions": "Working hours unspecified.",
+  "source_url": "https://mjv.inhire.app/vagas/972c7c3e-22c0-4669-ac6b-28771bcaf398/desenvolvedor-full-stack-net-angular",
+  "source_key": "inhire:mjv:972c7c3e-22c0-4669-ac6b-28771bcaf398",
+  "published_on": "2026-11-30",
+  "last_checked": "2026-12-03",
+  "role": [
+    "engineering"
+  ],
+  "specialty": [
+    "fullstack"
+  ],
+  "level": [
+    "senior"
+  ],
+  "work": [
+    "remote"
+  ],
+  "type": [
+    "contract"
+  ],
+  "region": [
+    "brazil"
+  ]
+}

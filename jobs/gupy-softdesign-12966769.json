@@ -1,0 +1,31 @@
+{
+  "company": "SoftDesign",
+  "job_title": "Software Engineer Mobile (Android)",
+  "location": "Brazil",
+  "summary": "Implement Android features and integrate mobile applications with external services.",
+  "requirements": "Android development in Java or Kotlin, Git and REST API integrations.",
+  "compensation": "Salary range not disclosed.",
+  "conditions": "Applications are scheduled to close on 2027-02-28.",
+  "source_url": "https://softdesign.gupy.io/jobs/12966769",
+  "source_key": "gupy:softdesign:12966769",
+  "published_on": "2026-12-01",
+  "last_checked": "2026-12-03",
+  "role": [
+    "engineering"
+  ],
+  "specialty": [
+    "mobile"
+  ],
+  "level": [
+    "unspecified"
+  ],
+  "work": [
+    "remote"
+  ],
+  "type": [
+    "permanent"
+  ],
+  "region": [
+    "brazil"
+  ]
+}

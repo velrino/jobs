@@ -1,0 +1,32 @@
+{
+  "company": "Zallpy Digital",
+  "job_title": "Senior Software Backend Engineer, Platform Enablement - Latin America (Brazil, Colombia or Peru)",
+  "location": "Brazil, Colombia or Peru",
+  "summary": "Build high-throughput services for real-time bidding and transactions using Go and FastAPI.",
+  "requirements": "Go, Python, REST APIs, relational databases and caching with Redis.",
+  "compensation": "Salary range not disclosed.",
+  "conditions": "The posting lists PJ and cooperative engagement options. Applicants may work from Brazil, Colombia or Peru.",
+  "source_url": "https://zallpy.inhire.app/vagas/cb4739c3-ff67-41d8-b634-15242cb4f16c/senior-software-backend-engineer-platform-enablement-latin-america-brazil-colombia-or-peru",
+  "source_key": "inhire:zallpy:cb4739c3-ff67-41d8-b634-15242cb4f16c",
+  "published_on": "2026-11-26",
+  "last_checked": "2026-12-03",
+  "role": [
+    "engineering"
+  ],
+  "specialty": [
+    "backend"
+  ],
+  "level": [
+    "senior"
+  ],
+  "work": [
+    "remote"
+  ],
+  "type": [
+    "contract"
+  ],
+  "region": [
+    "brazil",
+    "colombia"
+  ]
+}

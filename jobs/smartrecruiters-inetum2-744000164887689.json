@@ -1,0 +1,31 @@
+{
+  "company": "Inetum",
+  "job_title": "Consultor Sênior Cloud & DevOps (IaC)",
+  "location": "São Paulo, Brazil",
+  "summary": "Automate cloud infrastructure provisioning and maintain versioned infrastructure definitions.",
+  "requirements": "Terraform or similar tools, Git, CI/CD, scripting and GCP or OCI operations.",
+  "compensation": "Salary range not disclosed.",
+  "conditions": "On-demand work with a fixed monthly fee.",
+  "source_url": "https://jobs.smartrecruiters.com/Inetum2/744000164887689-consultor-senior-cloud-devops-iac-",
+  "source_key": "smartrecruiters:inetum2:744000164887689",
+  "published_on": "2026-12-02",
+  "last_checked": "2026-12-03",
+  "role": [
+    "engineering"
+  ],
+  "specialty": [
+    "platform"
+  ],
+  "level": [
+    "senior"
+  ],
+  "work": [
+    "remote"
+  ],
+  "type": [
+    "full-time"
+  ],
+  "region": [
+    "brazil"
+  ]
+}

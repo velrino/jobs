@@ -1,0 +1,35 @@
+{
+  "company": "EPAM Systems",
+  "job_title": "Lead AI Engineer",
+  "location": "Argentina, Brazil, Chile, Colombia, Mexico",
+  "summary": "Build AI agent applications and integrate them with Java services and cloud infrastructure.",
+  "requirements": "Relevant computing or engineering degree, at least five years of software engineering and B2+ English.",
+  "compensation": "Salary range not disclosed.",
+  "conditions": "Working hours unspecified.",
+  "source_url": "https://careers.epam.com/en/vacancy/lead-ai-engineer-blty518shmyfn3wr3ar_en",
+  "source_key": "epam:careers:blty518shmyfn3wr3ar",
+  "published_on": "2026-11-26",
+  "last_checked": "2026-12-03",
+  "role": [
+    "engineering"
+  ],
+  "specialty": [
+    "ai-ml"
+  ],
+  "level": [
+    "lead"
+  ],
+  "work": [
+    "remote"
+  ],
+  "type": [
+    "unspecified"
+  ],
+  "region": [
+    "argentina",
+    "brazil",
+    "chile",
+    "colombia",
+    "mexico"
+  ]
+}

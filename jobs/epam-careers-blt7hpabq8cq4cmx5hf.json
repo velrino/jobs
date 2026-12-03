@@ -1,0 +1,35 @@
+{
+  "company": "EPAM Systems",
+  "job_title": "Senior Cloud Engineer",
+  "location": "Argentina, Brazil, Chile, Colombia, Mexico",
+  "summary": "Automate cloud networking and DNS, DHCP and IP address management operations.",
+  "requirements": "Three or more years in infrastructure or platform engineering, hands-on Terraform and B2+ English.",
+  "compensation": "Salary range not disclosed.",
+  "conditions": "Working hours unspecified.",
+  "source_url": "https://careers.epam.com/en/vacancy/senior-cloud-engineer-blt7hpabq8cq4cmx5hf_en",
+  "source_key": "epam:careers:blt7hpabq8cq4cmx5hf",
+  "published_on": "2026-11-27",
+  "last_checked": "2026-12-03",
+  "role": [
+    "engineering"
+  ],
+  "specialty": [
+    "platform"
+  ],
+  "level": [
+    "senior"
+  ],
+  "work": [
+    "remote"
+  ],
+  "type": [
+    "unspecified"
+  ],
+  "region": [
+    "argentina",
+    "brazil",
+    "chile",
+    "colombia",
+    "mexico"
+  ]
+}

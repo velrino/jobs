@@ -1,0 +1,31 @@
+{
+  "company": "Efí",
+  "job_title": "Pessoa Estagiária de Política e Modelagem de Crédito e Cobrança",
+  "location": "Brazil",
+  "summary": "Help build credit and collections models and implement automated decision rules.",
+  "requirements": "Quantitative undergraduate degree in progress, from the fourth term onward. Python or SQL is preferred.",
+  "compensation": "BRL 2,200 internship stipend. The posting does not specify the pay period.",
+  "conditions": "30 hours per week, six hours per day between 08:00 and 18:00. Applications are scheduled to close on 2026-12-06.",
+  "source_url": "https://sejaefi.gupy.io/jobs/10354302",
+  "source_key": "gupy:sejaefi:10354302",
+  "published_on": "2026-11-26",
+  "last_checked": "2026-12-03",
+  "role": [
+    "data"
+  ],
+  "specialty": [
+    "unspecified"
+  ],
+  "level": [
+    "intern"
+  ],
+  "work": [
+    "remote"
+  ],
+  "type": [
+    "internship"
+  ],
+  "region": [
+    "brazil"
+  ]
+}

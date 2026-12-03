@@ -1,0 +1,31 @@
+{
+  "company": "Jump",
+  "job_title": "Desenvolvedor(a) Backend",
+  "location": "Brazil",
+  "summary": "Maintain REST endpoints on Azure Functions and write Jest tests alongside QA and frontend engineers.",
+  "requirements": "Node.js, JavaScript or TypeScript, REST APIs and Git. Project experience counts.",
+  "compensation": "Salary range not disclosed.",
+  "conditions": "PJ engagement.",
+  "source_url": "https://jump.inhire.app/vagas/20afeca3-18bb-4069-b597-f01d045dc3c2/desenvolvedora-backend",
+  "source_key": "inhire:jump:20afeca3-18bb-4069-b597-f01d045dc3c2",
+  "published_on": "2026-12-02",
+  "last_checked": "2026-12-03",
+  "role": [
+    "engineering"
+  ],
+  "specialty": [
+    "backend"
+  ],
+  "level": [
+    "junior"
+  ],
+  "work": [
+    "remote"
+  ],
+  "type": [
+    "contract"
+  ],
+  "region": [
+    "brazil"
+  ]
+}

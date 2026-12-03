@@ -1,0 +1,31 @@
+{
+  "company": "Zallpy Digital",
+  "job_title": "Pessoa Desenvolvedora Java Backend Sênior - Java/Kotlin com IA",
+  "location": "Brazil",
+  "summary": "Build backend services and orchestrate business processes using Java and Camunda.",
+  "requirements": "Java 21, Spring Boot, Spring Batch and asynchronous messaging such as RabbitMQ or Kafka.",
+  "compensation": "Salary range not disclosed.",
+  "conditions": "The posting lists PJ and cooperative engagement options. Working hours unspecified.",
+  "source_url": "https://zallpy.inhire.app/vagas/8393a55c-eba3-4612-8331-bbd8f4bd68d4/pessoa-desenvolvedora-java-backend-senior-javakotlin-com-ia",
+  "source_key": "inhire:zallpy:8393a55c-eba3-4612-8331-bbd8f4bd68d4",
+  "published_on": "2026-12-02",
+  "last_checked": "2026-12-03",
+  "role": [
+    "engineering"
+  ],
+  "specialty": [
+    "backend"
+  ],
+  "level": [
+    "senior"
+  ],
+  "work": [
+    "remote"
+  ],
+  "type": [
+    "contract"
+  ],
+  "region": [
+    "brazil"
+  ]
+}

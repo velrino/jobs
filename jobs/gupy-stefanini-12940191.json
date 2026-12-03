@@ -1,0 +1,31 @@
+{
+  "company": "Stefanini Group",
+  "job_title": "ANALISTA BACKUP SR",
+  "location": "Brazil",
+  "summary": "Administer enterprise backup infrastructure and troubleshoot failed backup or restore jobs.",
+  "requirements": "Enterprise backup administration, troubleshooting and recovery experience.",
+  "compensation": "Salary range not disclosed.",
+  "conditions": "Applications are scheduled to close on 2027-01-23.",
+  "source_url": "https://stefanini.gupy.io/jobs/12940191",
+  "source_key": "gupy:stefanini:12940191",
+  "published_on": "2026-11-30",
+  "last_checked": "2026-12-03",
+  "role": [
+    "it"
+  ],
+  "specialty": [
+    "platform"
+  ],
+  "level": [
+    "senior"
+  ],
+  "work": [
+    "remote"
+  ],
+  "type": [
+    "permanent"
+  ],
+  "region": [
+    "brazil"
+  ]
+}

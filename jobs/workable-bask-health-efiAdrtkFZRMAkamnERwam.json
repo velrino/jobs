@@ -1,0 +1,31 @@
+{
+  "company": "Bask Health",
+  "job_title": "ML Systems Engineer",
+  "location": "Brazil",
+  "summary": "Build production model-serving infrastructure and expose predictions through reliable services.",
+  "requirements": "3+ years of relevant professional experience. The technical profile covers TypeScript, Python, APIs, machine learning, Git.",
+  "compensation": "Salary range not disclosed.",
+  "conditions": "The employer lists this role as remote from Brazil with full-time hours.",
+  "source_url": "https://jobs.workable.com/view/efiAdrtkFZRMAkamnERwam/remote-ml-systems-engineer-in-brazil-at-bask-health",
+  "source_key": "workable:bask-health:efiAdrtkFZRMAkamnERwam",
+  "published_on": "2026-12-02",
+  "last_checked": "2026-12-03",
+  "role": [
+    "engineering"
+  ],
+  "specialty": [
+    "ai-ml"
+  ],
+  "level": [
+    "unspecified"
+  ],
+  "work": [
+    "remote"
+  ],
+  "type": [
+    "full-time"
+  ],
+  "region": [
+    "brazil"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "company": "CXP Brasil",
+  "job_title": "DevSecops - Remoto",
+  "location": "Brazil",
+  "summary": "Secure AWS and Kubernetes infrastructure and integrate security controls into infrastructure as code.",
+  "requirements": "AWS, EKS network and access controls, Terraform and secure infrastructure practices.",
+  "compensation": "Salary range not disclosed.",
+  "conditions": "Applications are scheduled to close on 2027-01-29.",
+  "source_url": "https://cxpbrasil.gupy.io/jobs/12964074",
+  "source_key": "gupy:cxpbrasil:12964074",
+  "published_on": "2026-12-01",
+  "last_checked": "2026-12-03",
+  "role": [
+    "engineering"
+  ],
+  "specialty": [
+    "security"
+  ],
+  "level": [
+    "unspecified"
+  ],
+  "work": [
+    "remote"
+  ],
+  "type": [
+    "contract"
+  ],
+  "region": [
+    "brazil"
+  ]
+}

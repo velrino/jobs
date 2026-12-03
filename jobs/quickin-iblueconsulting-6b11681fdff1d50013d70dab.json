@@ -1,0 +1,31 @@
+{
+  "company": "iblue Consulting",
+  "job_title": "[WG] ANALISTA DESENVOLVEDOR JAVA SÊNIOR",
+  "location": "Brazil",
+  "summary": "Develop Java services and maintain REST APIs for enterprise systems.",
+  "requirements": "Java 11 or later, Spring Boot, REST and JPA or Hibernate.",
+  "compensation": "Salary range not disclosed.",
+  "conditions": "Working hours unspecified.",
+  "source_url": "https://jobs.quickin.io/iblueconsulting/jobs/6b11681fdff1d50013d70dab",
+  "source_key": "quickin:iblueconsulting:6b11681fdff1d50013d70dab",
+  "published_on": "2026-12-03",
+  "last_checked": "2026-12-03",
+  "role": [
+    "engineering"
+  ],
+  "specialty": [
+    "backend"
+  ],
+  "level": [
+    "senior"
+  ],
+  "work": [
+    "remote"
+  ],
+  "type": [
+    "unspecified"
+  ],
+  "region": [
+    "brazil"
+  ]
+}

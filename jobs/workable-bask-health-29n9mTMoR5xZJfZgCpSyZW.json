@@ -1,0 +1,31 @@
+{
+  "company": "Bask Health",
+  "job_title": "Backend Engineering Intern",
+  "location": "Brazil",
+  "summary": "Help implement and test APIs and application logic for the telehealth platform.",
+  "requirements": "Relevant technical studies or equivalent skills gained through another learning path. The technical profile covers TypeScript, JavaScript, React, Node.js, SQL.",
+  "compensation": "Salary range not disclosed.",
+  "conditions": "The employer lists this role as remote from Brazil with full-time hours.",
+  "source_url": "https://jobs.workable.com/view/29n9mTMoR5xZJfZgCpSyZW/remote-backend-engineering-intern-in-brazil-at-bask-health",
+  "source_key": "workable:bask-health:29n9mTMoR5xZJfZgCpSyZW",
+  "published_on": "2026-12-02",
+  "last_checked": "2026-12-03",
+  "role": [
+    "engineering"
+  ],
+  "specialty": [
+    "backend"
+  ],
+  "level": [
+    "intern"
+  ],
+  "work": [
+    "remote"
+  ],
+  "type": [
+    "internship"
+  ],
+  "region": [
+    "brazil"
+  ]
+}

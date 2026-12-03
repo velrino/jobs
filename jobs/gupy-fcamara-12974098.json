@@ -1,0 +1,31 @@
+{
+  "company": "FCamara",
+  "job_title": "Desenvolvedor(a) Backend .NET - Pleno",
+  "location": "Brazil",
+  "summary": "Maintain .NET applications, resolve defects and automate processes with business teams.",
+  "requirements": "Hands-on technical leadership, C#, cloud services, relational databases and unit testing.",
+  "compensation": "Salary range not disclosed.",
+  "conditions": "Applications are scheduled to close on 2027-01-31.",
+  "source_url": "https://fcamara.gupy.io/jobs/12974098",
+  "source_key": "gupy:fcamara:12974098",
+  "published_on": "2026-12-02",
+  "last_checked": "2026-12-03",
+  "role": [
+    "engineering"
+  ],
+  "specialty": [
+    "backend"
+  ],
+  "level": [
+    "mid"
+  ],
+  "work": [
+    "remote"
+  ],
+  "type": [
+    "permanent"
+  ],
+  "region": [
+    "brazil"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "company": "Objective",
+  "job_title": "Tech Lead Java | Remoto (PJ, 4 meses)",
+  "location": "Brazil",
+  "summary": "Lead Java delivery and guide implementation, technical decisions and client-facing work.",
+  "requirements": "Java development, technical leadership and technical English for reading documentation.",
+  "compensation": "Salary range not disclosed.",
+  "conditions": "Four-month PJ contract.",
+  "source_url": "https://objective.inhire.app/vagas/62fc0ebe-30b2-49c4-811b-c49824a00d58/tech-lead-java-or-remoto-pj-4-meses",
+  "source_key": "inhire:objective:62fc0ebe-30b2-49c4-811b-c49824a00d58",
+  "published_on": "2026-11-30",
+  "last_checked": "2026-12-03",
+  "role": [
+    "engineering"
+  ],
+  "specialty": [
+    "backend"
+  ],
+  "level": [
+    "lead"
+  ],
+  "work": [
+    "remote"
+  ],
+  "type": [
+    "contract"
+  ],
+  "region": [
+    "brazil"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "company": "Dev.Pro",
+  "job_title": "Senior Software Engineer (.NET)",
+  "location": "São Paulo, Brazil; Buenos Aires, Argentina; Bogotá, Colombia",
+  "summary": "Build and integrate point-of-sale products using .NET, Angular and Azure.",
+  "requirements": "Five or more years with .NET, Angular and TypeScript, REST APIs, ASP.NET MVC and SQL Server. Upper-intermediate English.",
+  "compensation": "Salary range not disclosed.",
+  "conditions": "Independent contractor engagement. The company lists locations in Brazil, Argentina and Colombia.",
+  "source_url": "https://apply.workable.com/devpro/j/62B04CEA50/",
+  "source_key": "workable:devpro:62B04CEA50",
+  "published_on": "2026-12-01",
+  "last_checked": "2026-12-03",
+  "role": [
+    "engineering"
+  ],
+  "specialty": [
+    "fullstack"
+  ],
+  "level": [
+    "senior"
+  ],
+  "work": [
+    "remote"
+  ],
+  "type": [
+    "contract"
+  ],
+  "region": [
+    "brazil",
+    "argentina",
+    "colombia"
+  ]
+}

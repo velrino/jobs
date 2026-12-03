@@ -1,0 +1,31 @@
+{
+  "company": "Asaas",
+  "job_title": "Platform Engineer Senior (DevOps)",
+  "location": "Brazil",
+  "summary": "Operate the AI agent platform and automate access to cloud infrastructure.",
+  "requirements": "Production LLM applications or automation, AWS IAM, infrastructure as code and containers.",
+  "compensation": "Salary range not disclosed.",
+  "conditions": "Applications are scheduled to close on 2026-12-18.",
+  "source_url": "https://asaas.gupy.io/jobs/11550622",
+  "source_key": "gupy:asaas:11550622",
+  "published_on": "2026-12-01",
+  "last_checked": "2026-12-03",
+  "role": [
+    "engineering"
+  ],
+  "specialty": [
+    "platform"
+  ],
+  "level": [
+    "senior"
+  ],
+  "work": [
+    "remote"
+  ],
+  "type": [
+    "permanent"
+  ],
+  "region": [
+    "brazil"
+  ]
+}

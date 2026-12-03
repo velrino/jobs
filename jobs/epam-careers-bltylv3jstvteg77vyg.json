@@ -1,0 +1,35 @@
+{
+  "company": "EPAM Systems",
+  "job_title": "Power BI Data Analyst",
+  "location": "Argentina, Brazil, Chile, Colombia, Mexico",
+  "summary": "Turn prepared Snowflake datasets into dashboards and business reports.",
+  "requirements": "At least two years building Power BI reports, DAX, Power Query and B2+ English.",
+  "compensation": "Salary range not disclosed.",
+  "conditions": "Working hours unspecified.",
+  "source_url": "https://careers.epam.com/en/vacancy/power-bi-data-analyst-bltylv3jstvteg77vyg_en",
+  "source_key": "epam:careers:bltylv3jstvteg77vyg",
+  "published_on": "2026-12-02",
+  "last_checked": "2026-12-03",
+  "role": [
+    "data"
+  ],
+  "specialty": [
+    "unspecified"
+  ],
+  "level": [
+    "unspecified"
+  ],
+  "work": [
+    "remote"
+  ],
+  "type": [
+    "unspecified"
+  ],
+  "region": [
+    "argentina",
+    "brazil",
+    "chile",
+    "colombia",
+    "mexico"
+  ]
+}

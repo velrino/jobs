@@ -1,0 +1,31 @@
+{
+  "company": "Caju",
+  "job_title": "Analista de Dados e Automação Sênior (Foco em Prevenção a Fraudes)",
+  "location": "Brazil",
+  "summary": "Build dashboards and analytical datasets to track fraud rules, approvals and manual review volumes.",
+  "requirements": "Advanced SQL, Python and dashboard development. Databricks or Spark SQL is preferred.",
+  "compensation": "Salary range not disclosed.",
+  "conditions": "Applications are scheduled to close on 2026-12-07.",
+  "source_url": "https://caju.gupy.io/jobs/12955058",
+  "source_key": "gupy:caju:12955058",
+  "published_on": "2026-12-03",
+  "last_checked": "2026-12-03",
+  "role": [
+    "data"
+  ],
+  "specialty": [
+    "unspecified"
+  ],
+  "level": [
+    "senior"
+  ],
+  "work": [
+    "remote"
+  ],
+  "type": [
+    "permanent"
+  ],
+  "region": [
+    "brazil"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "company": "EPAM Systems",
+  "job_title": "Lead Data DevOps Engineer",
+  "location": "Argentina, Brazil, Chile, Colombia, Mexico",
+  "summary": "Design and operate an AWS data platform using managed data services and serverless infrastructure.",
+  "requirements": "Relevant computing degree or equivalent, five or more years of experience and B2 English.",
+  "compensation": "Salary range not disclosed.",
+  "conditions": "Working hours unspecified.",
+  "source_url": "https://careers.epam.com/en/vacancy/lead-data-devops-engineer-bltq5wid8ungtjjakjk_en",
+  "source_key": "epam:careers:bltq5wid8ungtjjakjk",
+  "published_on": "2026-11-26",
+  "last_checked": "2026-12-03",
+  "role": [
+    "data"
+  ],
+  "specialty": [
+    "platform"
+  ],
+  "level": [
+    "lead"
+  ],
+  "work": [
+    "remote"
+  ],
+  "type": [
+    "unspecified"
+  ],
+  "region": [
+    "argentina",
+    "brazil",
+    "chile",
+    "colombia",
+    "mexico"
+  ]
+}

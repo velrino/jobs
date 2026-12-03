@@ -1,0 +1,31 @@
+{
+  "company": "Grupo SysMap",
+  "job_title": "Arquiteto Integração Sr",
+  "location": "Brazil",
+  "summary": "Document integration requirements and select integration patterns for engineering teams.",
+  "requirements": "REST, SOAP, messaging, ETL and API authentication for cloud and on-premises systems.",
+  "compensation": "Salary range not disclosed.",
+  "conditions": "Applications are scheduled to close on 2027-02-28.",
+  "source_url": "https://gruposysmap.gupy.io/jobs/12960861",
+  "source_key": "gupy:gruposysmap:12960861",
+  "published_on": "2026-12-01",
+  "last_checked": "2026-12-03",
+  "role": [
+    "engineering"
+  ],
+  "specialty": [
+    "architecture"
+  ],
+  "level": [
+    "senior"
+  ],
+  "work": [
+    "remote"
+  ],
+  "type": [
+    "permanent"
+  ],
+  "region": [
+    "brazil"
+  ]
+}

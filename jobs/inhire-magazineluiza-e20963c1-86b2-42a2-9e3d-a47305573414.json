@@ -1,0 +1,31 @@
+{
+  "company": "Magazine Luiza",
+  "job_title": "ANALISTA SEGURANÇA INFORMACAO PL - MGC",
+  "location": "Brazil",
+  "summary": "Operate network security controls and analyze traffic and logs for unusual activity.",
+  "requirements": "Network security tooling, segmentation and access controls, including IDS/IPS, NAC or web proxies.",
+  "compensation": "Salary range not disclosed.",
+  "conditions": "CLT employment. Working hours unspecified.",
+  "source_url": "https://magazineluiza.inhire.app/vagas/e20963c1-86b2-42a2-9e3d-a47305573414/analista-seguranca-informacao-pl-mgc",
+  "source_key": "inhire:magazineluiza:e20963c1-86b2-42a2-9e3d-a47305573414",
+  "published_on": "2026-11-26",
+  "last_checked": "2026-12-03",
+  "role": [
+    "it"
+  ],
+  "specialty": [
+    "security"
+  ],
+  "level": [
+    "mid"
+  ],
+  "work": [
+    "remote"
+  ],
+  "type": [
+    "permanent"
+  ],
+  "region": [
+    "brazil"
+  ]
+}

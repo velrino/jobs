@@ -1,0 +1,31 @@
+{
+  "company": "Digisystem",
+  "job_title": "Analista DBA SR",
+  "location": "Brazil",
+  "summary": "Maintain highly available databases, tune queries and monitor critical database systems.",
+  "requirements": "Relational and nonrelational databases, high availability, Always On and monitoring tools.",
+  "compensation": "Salary range not disclosed.",
+  "conditions": "CLT employment, 40 hours per week.",
+  "source_url": "https://jobs.recrutei.com.br/digisystem/vacancy/167864-analista-dba-sr",
+  "source_key": "recrutei:digisystem:167864",
+  "published_on": "2026-12-01",
+  "last_checked": "2026-12-03",
+  "role": [
+    "it"
+  ],
+  "specialty": [
+    "platform"
+  ],
+  "level": [
+    "senior"
+  ],
+  "work": [
+    "remote"
+  ],
+  "type": [
+    "permanent"
+  ],
+  "region": [
+    "brazil"
+  ]
+}

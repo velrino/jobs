@@ -1,0 +1,31 @@
+{
+  "company": "Neogrid Carreiras",
+  "job_title": "Pessoa Administradora de Banco de Dados Pleno",
+  "location": "Brazil",
+  "summary": "Maintain availability, performance and integrity of relational and nonrelational databases.",
+  "requirements": "Basic database administration, query analysis and experience with PostgreSQL, SQL Server, MySQL or MongoDB.",
+  "compensation": "Salary range not disclosed.",
+  "conditions": "Applications are scheduled to close on 2026-12-04.",
+  "source_url": "https://neogridcarreiras.gupy.io/jobs/12917566",
+  "source_key": "gupy:neogridcarreiras:12917566",
+  "published_on": "2026-11-27",
+  "last_checked": "2026-12-03",
+  "role": [
+    "it"
+  ],
+  "specialty": [
+    "platform"
+  ],
+  "level": [
+    "mid"
+  ],
+  "work": [
+    "remote"
+  ],
+  "type": [
+    "permanent"
+  ],
+  "region": [
+    "brazil"
+  ]
+}
