@@ -24,6 +24,12 @@ def gh(*args, payload=None):
         return subprocess.check_output(command + ['--input', body.name], cwd=ROOT, text=True)
 
 
+def repository_issues(repo):
+    endpoint = f'repos/{repo}/issues?state=all&per_page=100'
+    pages = json.loads(gh('api', '--paginate', '--slurp', endpoint))
+    return [issue for page in pages for issue in page if 'pull_request' not in issue]
+
+
 def labels():
     return [dict(name=f"{group['id']}:{value}", color=group['color'], description=description)
             for group in CATALOG['groups'] for value, description in group['values'].items()]
@@ -143,8 +149,7 @@ def main():
                 endpoint = f"{prefix}/labels" + (f"/{quote(desired['name'], safe='')}" if current else '')
                 gh('api', '--method', 'PATCH' if current else 'POST', endpoint, payload=desired)
         return
-    issues = [x for page in json.loads(gh('api', '--paginate', '--slurp',
-              f'{prefix}/issues?state=all&per_page=100')) for x in page if 'pull_request' not in x]
+    issues = repository_issues(repo)
     missing = {label for r in records for label in r['labels']} - existing_labels.keys()
     if args.apply and missing:
         raise ValueError(f'Sync labels first; missing: {sorted(missing)}')
