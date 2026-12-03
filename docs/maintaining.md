@@ -83,7 +83,7 @@ Agents start with [AGENTS.md](../AGENTS.md): [discover jobs](../.agents/workflow
 
 For committed records, open [Publish selected jobs](https://github.com/velrino/jobs/actions/workflows/publish.yml), choose **Run workflow**, enter explicit `jobs/NAME.json` paths and leave `apply` unchecked to preview. Review the run log, then run with `apply` checked to sync labels and create missing issues. Select the default branch with reviewed records. Inputs are passed as data, never executed as shell commands.
 
-The Action enforces the seven-day window using the America/Sao_Paulo calendar, validates before writing and serializes Action runs. Coordinate local publishers separately. It searches neither the web nor live vacancy availability: discovery and maintenance require an agent to inspect employer sources. No recurring schedule is enabled.
+The Action enforces the seven-day window using the America/Sao_Paulo calendar, validates before writing and serializes Action runs. Coordinate local publishers separately. It searches neither the web nor live vacancy availability: discovery and maintenance require an agent to inspect employer sources. The separate [discovery workflow](../.agents/workflows/discover-jobs.md#collect-leads-from-gupy-and-workable) collects review candidates daily. Publication requires an explicit apply operation.
 
 ## Validation
 

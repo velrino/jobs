@@ -4,6 +4,26 @@
 
 Read the requested count, seniority, geography and work arrangement from the conversation. Default to all levels, prioritize confirmed remote opportunities eligible for applicants in Brazil/LATAM, and apply the [maintainer guide's publication-date policy](../../docs/maintaining.md#publication-dates). Work arrangement and eligible geography come before seniority when ordering the publication queue: internships/junior first within the remote selection, then mid-level, senior and leadership. Do not fill a remote target with hybrid/on-site postings or remote jobs restricted to another country. Keep relocation in a separate secondary selection when requested. Do not silently broaden geography or age to reach the requested count.
 
+## Collect leads from Gupy and Workable
+
+From the repository root, run:
+
+```sh
+python3 scripts/discover.py --repo velrino/jobs
+```
+
+The command requires Python 3.10+ and an authenticated GitHub CLI with read access. It searches recent remote technology openings and checks local records and open and closed issues before fetching details for new leads. It prints a directory under `.local/discovery/`. Open its `review.json` for the candidate links, employer boards, per-source counts and pending pages. Same-title listings with distinct identifiers remain visible for comparison. Counts refer to postings and can include multiple listings for one vacancy.
+
+Each invocation reads up to five new pages per search by default. On the same São Paulo calendar date, resume the printed directory to reuse successful pages and posting checks and retry failures:
+
+```sh
+python3 scripts/discover.py --resume .local/discovery/RUN_DIRECTORY --max-pages 10
+```
+
+Use `--source gupy` or `--source workable` to select a provider, and `--max-pages 0` to follow all available pages. A pending entry marked `page budget` identifies a search with more pages. Other pending entries indicate an incomplete source check and produce a nonzero exit status. Start a fresh run to recheck cached posting evidence.
+
+The daily **Discover jobs for review** Action runs at 10:17 UTC (07:17 in São Paulo) and also supports manual dispatch. Download the review artifact from the run page. The collection uses read-only repository permissions. For each candidate, continue with the employer verification and publication procedure below. In particular, check the application form, original date, country restrictions, office attendance and employment conditions against the full posting.
+
 ## Procedure
 
 1. Read README.md, docs/maintaining.md and the catalog. Inspect existing `jobs/*.json` and search open and closed GitHub issues before collecting candidates.
