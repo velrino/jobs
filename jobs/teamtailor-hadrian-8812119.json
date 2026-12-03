@@ -1,0 +1,32 @@
+{
+  "company": "Hadrian",
+  "job_title": "Infrastructure Engineer (LATAM)",
+  "location": "Latin America, including Brazil",
+  "summary": "Build and operate infrastructure and delivery pipelines for Hadrian’s cloud platform.",
+  "requirements": "Three to five years in infrastructure engineering, Kubernetes, AWS, Terraform or OpenTofu, and fluent English.",
+  "compensation": "Salary range not disclosed.",
+  "conditions": "Working hours unspecified.",
+  "source_url": "https://careers.hadrian.io/jobs/8812119-infrastructure-engineer-latam",
+  "source_key": "teamtailor:hadrian:8812119",
+  "published_on": "2026-11-30",
+  "last_checked": "2026-12-03",
+  "role": [
+    "engineering"
+  ],
+  "specialty": [
+    "platform"
+  ],
+  "level": [
+    "unspecified"
+  ],
+  "work": [
+    "remote"
+  ],
+  "type": [
+    "full-time"
+  ],
+  "region": [
+    "brazil",
+    "latam"
+  ]
+}

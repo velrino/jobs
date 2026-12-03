@@ -1,0 +1,31 @@
+{
+  "company": "ioasys",
+  "job_title": "Data Engineer",
+  "location": "Santa Rita, PB, Brazil",
+  "summary": "Document architecture decisions and manage Databricks and cloud data platform components.",
+  "requirements": "Databricks, SQL, Python, ETL or ELT, data modeling and warehouse experience.",
+  "compensation": "Salary range not disclosed.",
+  "conditions": "Applications are scheduled to close on 2027-02-01.",
+  "source_url": "https://ioasys.gupy.io/jobs/12982345",
+  "source_key": "gupy:ioasys:12982345",
+  "published_on": "2026-12-03",
+  "last_checked": "2026-12-03",
+  "role": [
+    "data"
+  ],
+  "specialty": [
+    "unspecified"
+  ],
+  "level": [
+    "unspecified"
+  ],
+  "work": [
+    "hybrid"
+  ],
+  "type": [
+    "permanent"
+  ],
+  "region": [
+    "brazil"
+  ]
+}

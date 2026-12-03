@@ -1,0 +1,31 @@
+{
+  "company": "Riachuelo",
+  "job_title": "Analista de Sistemas Pleno",
+  "location": "Brazil",
+  "summary": "Develop and maintain web and mobile applications using React and React Native.",
+  "requirements": "Experience building frontend applications in the React ecosystem and working with mobile and web interfaces.",
+  "compensation": "Salary range not disclosed.",
+  "conditions": "Working hours unspecified.",
+  "source_url": "https://riachuelo.inhire.app/vagas/2e732d57-b234-4869-a924-c6e384b0d6b5/analista-de-sistemas-pleno",
+  "source_key": "inhire:riachuelo:2e732d57-b234-4869-a924-c6e384b0d6b5",
+  "published_on": "2026-12-01",
+  "last_checked": "2026-12-03",
+  "role": [
+    "engineering"
+  ],
+  "specialty": [
+    "fullstack"
+  ],
+  "level": [
+    "mid"
+  ],
+  "work": [
+    "remote"
+  ],
+  "type": [
+    "permanent"
+  ],
+  "region": [
+    "brazil"
+  ]
+}

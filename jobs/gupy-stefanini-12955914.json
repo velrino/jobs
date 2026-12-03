@@ -1,0 +1,31 @@
+{
+  "company": "Stefanini Group",
+  "job_title": "DESENVOLVEDOR FULL STACK SR",
+  "location": "Belo Horizonte, MG, Brazil",
+  "summary": "Develop and maintain scalable web applications across the frontend and backend.",
+  "requirements": "JavaScript and TypeScript, React or Angular, and Node.js or Java with Spring.",
+  "compensation": "Salary range not disclosed.",
+  "conditions": "Applications are scheduled to close on 2027-01-26.",
+  "source_url": "https://stefanini.gupy.io/jobs/12955914",
+  "source_key": "gupy:stefanini:12955914",
+  "published_on": "2026-12-02",
+  "last_checked": "2026-12-03",
+  "role": [
+    "engineering"
+  ],
+  "specialty": [
+    "fullstack"
+  ],
+  "level": [
+    "senior"
+  ],
+  "work": [
+    "hybrid"
+  ],
+  "type": [
+    "contract"
+  ],
+  "region": [
+    "brazil"
+  ]
+}

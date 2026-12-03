@@ -1,0 +1,31 @@
+{
+  "company": "Anbima",
+  "job_title": "Analista de dados - Pleno",
+  "location": "Rio de Janeiro, RJ, Brazil",
+  "summary": "Investigate data trends and translate business questions into metrics and diagnostic analyses.",
+  "requirements": "SQL, exploratory data analysis, BI visualization and the ability to communicate findings.",
+  "compensation": "Salary range not disclosed.",
+  "conditions": "Three office days and two home-office days per week. Applications are scheduled to close on 2027-03-28.",
+  "source_url": "https://anbima.gupy.io/jobs/12958861",
+  "source_key": "gupy:anbima:12958861",
+  "published_on": "2026-11-29",
+  "last_checked": "2026-12-03",
+  "role": [
+    "data"
+  ],
+  "specialty": [
+    "unspecified"
+  ],
+  "level": [
+    "mid"
+  ],
+  "work": [
+    "hybrid"
+  ],
+  "type": [
+    "permanent"
+  ],
+  "region": [
+    "brazil"
+  ]
+}

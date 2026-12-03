@@ -1,0 +1,32 @@
+{
+  "company": "Stefanini Group",
+  "job_title": "Analista de Observabilidade e SRE Jr/Pleno (CÓPIA)",
+  "location": "Rio de Janeiro, RJ, Brazil",
+  "summary": "Help engineering teams adopt reliability metrics and configure monitoring and alerting.",
+  "requirements": "Hands-on monitoring experience with Zabbix and Dynatrace and familiarity with SRE practices.",
+  "compensation": "Salary range not disclosed.",
+  "conditions": "Requires office attendance in Caju, Rio de Janeiro, two or three times per week. Applications are scheduled to close on 2027-01-29.",
+  "source_url": "https://stefanini.gupy.io/jobs/12961935",
+  "source_key": "gupy:stefanini:12961935",
+  "published_on": "2026-11-30",
+  "last_checked": "2026-12-03",
+  "role": [
+    "it"
+  ],
+  "specialty": [
+    "platform"
+  ],
+  "level": [
+    "junior",
+    "mid"
+  ],
+  "work": [
+    "hybrid"
+  ],
+  "type": [
+    "permanent"
+  ],
+  "region": [
+    "brazil"
+  ]
+}

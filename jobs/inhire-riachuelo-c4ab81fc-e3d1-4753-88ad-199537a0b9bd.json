@@ -1,0 +1,31 @@
+{
+  "company": "Riachuelo",
+  "job_title": "Analista Sistemas Sr I Java",
+  "location": "Brazil",
+  "summary": "Develop Java services with Spring Boot and Spring Data for the retailer’s systems.",
+  "requirements": "Java and Spring experience developing and maintaining backend services.",
+  "compensation": "Salary range not disclosed.",
+  "conditions": "Working hours unspecified.",
+  "source_url": "https://riachuelo.inhire.app/vagas/c4ab81fc-e3d1-4753-88ad-199537a0b9bd/analista-sistemas-sr-i-java",
+  "source_key": "inhire:riachuelo:c4ab81fc-e3d1-4753-88ad-199537a0b9bd",
+  "published_on": "2026-12-02",
+  "last_checked": "2026-12-03",
+  "role": [
+    "engineering"
+  ],
+  "specialty": [
+    "backend"
+  ],
+  "level": [
+    "senior"
+  ],
+  "work": [
+    "remote"
+  ],
+  "type": [
+    "permanent"
+  ],
+  "region": [
+    "brazil"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "company": "Um Telecom",
+  "job_title": "Desenvolvedor de Sistemas Pleno",
+  "location": "Recife, PE, Brazil",
+  "summary": "Develop and maintain web systems and database-backed applications.",
+  "requirements": "Familiarity with web development, frameworks such as Django, Echo or Laravel and relational and nonrelational databases.",
+  "compensation": "Salary range not disclosed.",
+  "conditions": "Applications are scheduled to close on 2027-01-23.",
+  "source_url": "https://umtelecom.gupy.io/jobs/12937563",
+  "source_key": "gupy:umtelecom:12937563",
+  "published_on": "2026-12-01",
+  "last_checked": "2026-12-03",
+  "role": [
+    "engineering"
+  ],
+  "specialty": [
+    "unspecified"
+  ],
+  "level": [
+    "mid"
+  ],
+  "work": [
+    "on-site"
+  ],
+  "type": [
+    "permanent"
+  ],
+  "region": [
+    "brazil"
+  ]
+}

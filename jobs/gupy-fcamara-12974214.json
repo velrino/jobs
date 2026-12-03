@@ -1,0 +1,31 @@
+{
+  "company": "FCamara",
+  "job_title": "Desenvolvedor(a) Backend .NET - Sênior",
+  "location": "São Paulo, SP, Brazil",
+  "summary": "Implement credit systems and develop products and controls for the bank’s credit business.",
+  "requirements": "C#, .NET Core, object-oriented design, databases, API development and integration.",
+  "compensation": "Salary range not disclosed.",
+  "conditions": "Applications are scheduled to close on 2027-01-31.",
+  "source_url": "https://fcamara.gupy.io/jobs/12974214",
+  "source_key": "gupy:fcamara:12974214",
+  "published_on": "2026-12-02",
+  "last_checked": "2026-12-03",
+  "role": [
+    "engineering"
+  ],
+  "specialty": [
+    "backend"
+  ],
+  "level": [
+    "senior"
+  ],
+  "work": [
+    "hybrid"
+  ],
+  "type": [
+    "permanent"
+  ],
+  "region": [
+    "brazil"
+  ]
+}

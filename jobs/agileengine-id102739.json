@@ -1,0 +1,32 @@
+{
+  "company": "AgileEngine",
+  "job_title": "Senior Site Reliability Engineer",
+  "location": "Argentina, Brazil, Colombia, Mexico, Guatemala",
+  "summary": "Build and operate secure AWS infrastructure and CI/CD pipelines supporting application deployments.",
+  "requirements": "Eight to ten years writing infrastructure and configuration as code, AWS architecture, Terraform or CloudFormation, and strong English.",
+  "compensation": "Salary range not disclosed.",
+  "conditions": "After-hours support is required when needed.",
+  "source_url": "https://join.agileengine.com/open-positions/senior-site-reliability-engineer-bloomberg-ig-id102739/",
+  "source_key": "agileengine:id102739",
+  "published_on": "2026-11-30",
+  "last_checked": "2026-12-03",
+  "role": [
+    "engineering"
+  ],
+  "specialty": [
+    "platform"
+  ],
+  "level": [
+    "senior"
+  ],
+  "work": [
+    "remote"
+  ],
+  "type": [
+    "full-time"
+  ],
+  "region": [
+    "brazil",
+    "latam"
+  ]
+}

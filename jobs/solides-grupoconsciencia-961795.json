@@ -1,0 +1,31 @@
+{
+  "company": "Grupo Consciência",
+  "job_title": "Estágio em Infraestrutura",
+  "location": "Brazil",
+  "summary": "Support users, troubleshoot equipment and networks and maintain technical documentation under supervision.",
+  "requirements": "Enrollment in a program related to the role and availability for the internship schedule.",
+  "compensation": "The portal displays BRL 1,000 as the stipend amount. The pay period is unspecified.",
+  "conditions": "Working hours unspecified.",
+  "source_url": "https://grupoconsciencia.vagas.solides.com.br/vaga/961795",
+  "source_key": "solides:grupoconsciencia:961795",
+  "published_on": "2026-12-02",
+  "last_checked": "2026-12-03",
+  "role": [
+    "it"
+  ],
+  "specialty": [
+    "it-support"
+  ],
+  "level": [
+    "intern"
+  ],
+  "work": [
+    "remote"
+  ],
+  "type": [
+    "internship"
+  ],
+  "region": [
+    "brazil"
+  ]
+}

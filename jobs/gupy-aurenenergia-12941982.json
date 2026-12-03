@@ -1,0 +1,31 @@
+{
+  "company": "Auren Energia",
+  "job_title": "Cientista de Dados Sênior – Semântica e IA",
+  "location": "São Paulo, SP, Brazil",
+  "summary": "Model the semantic layer used by data agents, including Cube views, dimensions, measures and pre-aggregations.",
+  "requirements": "Python, advanced SQL, applied statistics and probability.",
+  "compensation": "Salary range not disclosed.",
+  "conditions": "Applications are scheduled to close on 2026-12-21.",
+  "source_url": "https://aurenenergia.gupy.io/jobs/12941982",
+  "source_key": "gupy:aurenenergia:12941982",
+  "published_on": "2026-12-03",
+  "last_checked": "2026-12-03",
+  "role": [
+    "data"
+  ],
+  "specialty": [
+    "ai-ml"
+  ],
+  "level": [
+    "senior"
+  ],
+  "work": [
+    "hybrid"
+  ],
+  "type": [
+    "permanent"
+  ],
+  "region": [
+    "brazil"
+  ]
+}

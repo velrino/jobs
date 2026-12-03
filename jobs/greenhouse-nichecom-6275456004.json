@@ -1,0 +1,32 @@
+{
+  "company": "Niche",
+  "job_title": "Sr. Analytics Engineer (Brazil and Argentina Only)",
+  "location": "Argentina or Brazil",
+  "summary": "Build and maintain dbt models, semantic layers and BI views and improve the reliability of transformation pipelines.",
+  "requirements": "Six or more years in analytics engineering, data engineering or enterprise modeling. Advanced SQL and dbt, Snowflake and Python.",
+  "compensation": "Salary range not disclosed.",
+  "conditions": "Working hours unspecified.",
+  "source_url": "https://www.niche.com/about/jobs?gh_jid=6275456004",
+  "source_key": "greenhouse:nichecom:6275456004",
+  "published_on": "2026-12-01",
+  "last_checked": "2026-12-03",
+  "role": [
+    "data"
+  ],
+  "specialty": [
+    "unspecified"
+  ],
+  "level": [
+    "senior"
+  ],
+  "work": [
+    "remote"
+  ],
+  "type": [
+    "unspecified"
+  ],
+  "region": [
+    "brazil",
+    "argentina"
+  ]
+}

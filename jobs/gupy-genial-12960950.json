@@ -1,0 +1,31 @@
+{
+  "company": "Genial Investimentos",
+  "job_title": "Desenvolvedor .NET Sênior",
+  "location": "São Paulo, SP, Brazil",
+  "summary": "Build and integrate C# and React applications, REST APIs and microservices.",
+  "requirements": "Strong .NET and C# experience, React knowledge and experience integrating services.",
+  "compensation": "Salary range not disclosed.",
+  "conditions": "Applications are scheduled to close on 2027-01-29.",
+  "source_url": "https://genial.gupy.io/jobs/12960950",
+  "source_key": "gupy:genial:12960950",
+  "published_on": "2026-11-30",
+  "last_checked": "2026-12-03",
+  "role": [
+    "engineering"
+  ],
+  "specialty": [
+    "fullstack"
+  ],
+  "level": [
+    "senior"
+  ],
+  "work": [
+    "on-site"
+  ],
+  "type": [
+    "permanent"
+  ],
+  "region": [
+    "brazil"
+  ]
+}

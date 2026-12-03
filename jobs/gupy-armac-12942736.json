@@ -1,0 +1,31 @@
+{
+  "company": "Armac",
+  "job_title": "ANALISTA DE SEGURANCA DA INFORMACAO PL",
+  "location": "São Paulo, SP, Brazil",
+  "summary": "Investigate and respond to incidents using Microsoft Defender, Entra ID, Purview and endpoint logs.",
+  "requirements": "A related degree and at least three years in information security or security-focused infrastructure.",
+  "compensation": "Salary range not disclosed.",
+  "conditions": "Applications are scheduled to close on 2027-01-30.",
+  "source_url": "https://armac.gupy.io/jobs/12942736",
+  "source_key": "gupy:armac:12942736",
+  "published_on": "2026-11-30",
+  "last_checked": "2026-12-03",
+  "role": [
+    "it"
+  ],
+  "specialty": [
+    "security"
+  ],
+  "level": [
+    "mid"
+  ],
+  "work": [
+    "hybrid"
+  ],
+  "type": [
+    "permanent"
+  ],
+  "region": [
+    "brazil"
+  ]
+}

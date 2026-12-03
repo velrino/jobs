@@ -1,0 +1,31 @@
+{
+  "company": "DALTEZ COMERCIO E LOGISTICA DE ALIMENTOS LTDA.",
+  "job_title": "Desenvolvedor Back-end",
+  "location": "Brazil",
+  "summary": "Develop PHP and Laravel applications, integrate REST APIs and implement AI agents.",
+  "requirements": "PHP, Laravel, SQL, Git and familiarity with generative AI and software architecture.",
+  "compensation": "BRL 2,000–4,000. The pay period is unspecified.",
+  "conditions": "Working hours unspecified.",
+  "source_url": "https://daltez.vagas.solides.com.br/vaga/961236",
+  "source_key": "solides:daltez:961236",
+  "published_on": "2026-12-02",
+  "last_checked": "2026-12-03",
+  "role": [
+    "engineering"
+  ],
+  "specialty": [
+    "backend"
+  ],
+  "level": [
+    "mid"
+  ],
+  "work": [
+    "remote"
+  ],
+  "type": [
+    "contract"
+  ],
+  "region": [
+    "brazil"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "company": "Clara",
+  "job_title": "Staff DevOps Engineer (Ingeniero DevOps Staff) - Remote First",
+  "location": "São Paulo, Brazil; Bogotá, Colombia; or Mexico City, Mexico",
+  "summary": "Improve Clara’s infrastructure and deployment systems, participate in on-call rotations and reduce incident recovery times.",
+  "requirements": "A related degree, at least five years in DevOps, platform engineering or SRE and intermediate to advanced English.",
+  "compensation": "Salary range not disclosed.",
+  "conditions": "Day-to-day work is remote. Onboarding, team gatherings and customer visits require in-person attendance.",
+  "source_url": "https://job-boards.greenhouse.io/clara/jobs/5314291007",
+  "source_key": "greenhouse:clara:5314291007",
+  "published_on": "2026-12-02",
+  "last_checked": "2026-12-03",
+  "role": [
+    "engineering"
+  ],
+  "specialty": [
+    "platform"
+  ],
+  "level": [
+    "staff"
+  ],
+  "work": [
+    "hybrid"
+  ],
+  "type": [
+    "unspecified"
+  ],
+  "region": [
+    "brazil",
+    "latam"
+  ]
+}

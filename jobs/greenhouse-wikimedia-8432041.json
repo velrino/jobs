@@ -1,0 +1,31 @@
+{
+  "company": "Wikimedia Foundation",
+  "job_title": "Senior Software Engineer (Security)",
+  "location": "Brazil and other employer-listed countries",
+  "summary": "Build features that protect Wikipedia users and strengthen security across large-scale web applications.",
+  "requirements": "At least five years of software engineering experience, ideally focused on security. Current work authorization in the hiring country is required.",
+  "compensation": "Brazilian salary range undisclosed. The U.S. range in the source applies to U.S.-based hires.",
+  "conditions": "The foundation uses a local employer of record for hires outside the U.S.",
+  "source_url": "https://job-boards.greenhouse.io/wikimedia/jobs/8432041",
+  "source_key": "greenhouse:wikimedia:8432041",
+  "published_on": "2026-12-02",
+  "last_checked": "2026-12-03",
+  "role": [
+    "engineering"
+  ],
+  "specialty": [
+    "security"
+  ],
+  "level": [
+    "senior"
+  ],
+  "work": [
+    "remote"
+  ],
+  "type": [
+    "unspecified"
+  ],
+  "region": [
+    "brazil"
+  ]
+}

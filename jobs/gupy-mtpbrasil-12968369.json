@@ -1,0 +1,31 @@
+{
+  "company": "MTP Métodos e Tecnologia – Brasil",
+  "job_title": "12968369 - Analista DevOps Sênior",
+  "location": "Rio de Janeiro, RJ, Brazil",
+  "summary": "Automate reliable deployments and administer the platforms used by development, testing and operations teams.",
+  "requirements": "Advanced Linux administration, Kubernetes or OpenShift, and CI/CD experience with Jenkins, Git and Groovy.",
+  "compensation": "Salary range not disclosed.",
+  "conditions": "The employer requires on-site attendance for half of each month. Applications are scheduled to close on 2027-01-30.",
+  "source_url": "https://mtpbrasil.gupy.io/jobs/12968369",
+  "source_key": "gupy:mtpbrasil:12968369",
+  "published_on": "2026-12-01",
+  "last_checked": "2026-12-03",
+  "role": [
+    "engineering"
+  ],
+  "specialty": [
+    "platform"
+  ],
+  "level": [
+    "senior"
+  ],
+  "work": [
+    "hybrid"
+  ],
+  "type": [
+    "contract"
+  ],
+  "region": [
+    "brazil"
+  ]
+}

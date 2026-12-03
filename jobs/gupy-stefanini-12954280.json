@@ -1,0 +1,31 @@
+{
+  "company": "Stefanini Group",
+  "job_title": "DESENVOLVEDOR FULLSTACK SR - .NET/REACT",
+  "location": "Brasília, DF, Brazil",
+  "summary": "Build corporate applications with .NET and React and integrate systems using REST APIs.",
+  "requirements": "A technology degree and experience developing and maintaining C# and React applications.",
+  "compensation": "Salary range not disclosed.",
+  "conditions": "Office attendance in Asa Norte, Brasília. Applications are scheduled to close on 2026-12-31.",
+  "source_url": "https://stefanini.gupy.io/jobs/12954280",
+  "source_key": "gupy:stefanini:12954280",
+  "published_on": "2026-12-01",
+  "last_checked": "2026-12-03",
+  "role": [
+    "engineering"
+  ],
+  "specialty": [
+    "fullstack"
+  ],
+  "level": [
+    "senior"
+  ],
+  "work": [
+    "hybrid"
+  ],
+  "type": [
+    "permanent"
+  ],
+  "region": [
+    "brazil"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "company": "Solo Network Brasil S.A.",
+  "job_title": "Engenheiro(a) de Dados Pleno",
+  "location": "Brazil",
+  "summary": "Build ingestion and transformation pipelines and help clients develop data architectures.",
+  "requirements": "ETL or ELT experience, advanced Python and SQL and knowledge of relational and nonrelational databases.",
+  "compensation": "Salary range not disclosed.",
+  "conditions": "Working hours unspecified.",
+  "source_url": "https://solonetwork.vagas.solides.com.br/vaga/960306",
+  "source_key": "solides:solonetwork:960306",
+  "published_on": "2026-11-30",
+  "last_checked": "2026-12-03",
+  "role": [
+    "data"
+  ],
+  "specialty": [
+    "unspecified"
+  ],
+  "level": [
+    "mid"
+  ],
+  "work": [
+    "remote"
+  ],
+  "type": [
+    "unspecified"
+  ],
+  "region": [
+    "brazil"
+  ]
+}

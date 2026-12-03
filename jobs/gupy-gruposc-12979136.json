@@ -1,0 +1,31 @@
+{
+  "company": "GrupoSC",
+  "job_title": "Desenvolvedor Full Stack IA Sr",
+  "location": "São Paulo, SP, Brazil",
+  "summary": "Build frontend and backend components for AI agents and help the product owner refine technical work.",
+  "requirements": "A related degree, microservice architecture experience and REST API development.",
+  "compensation": "Salary range not disclosed.",
+  "conditions": "Three office days per week. Applications are scheduled to close on 2027-03-08.",
+  "source_url": "https://gruposc.gupy.io/jobs/12979136",
+  "source_key": "gupy:gruposc:12979136",
+  "published_on": "2026-12-03",
+  "last_checked": "2026-12-03",
+  "role": [
+    "engineering"
+  ],
+  "specialty": [
+    "ai-ml"
+  ],
+  "level": [
+    "senior"
+  ],
+  "work": [
+    "hybrid"
+  ],
+  "type": [
+    "permanent"
+  ],
+  "region": [
+    "brazil"
+  ]
+}

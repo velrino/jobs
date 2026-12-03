@@ -1,0 +1,31 @@
+{
+  "company": "Smarthis",
+  "job_title": "Sr Cloud Platform & DevOps Engineer",
+  "location": "São José dos Campos, SP, Brazil",
+  "summary": "Maintain Azure infrastructure for the data platform and build CI/CD pipelines across environments.",
+  "requirements": "Azure, Azure DevOps, infrastructure as code and cloud security experience.",
+  "compensation": "Salary range not disclosed.",
+  "conditions": "Applications are scheduled to close on 2027-01-27.",
+  "source_url": "https://smarthis.gupy.io/jobs/12958265",
+  "source_key": "gupy:smarthis:12958265",
+  "published_on": "2026-11-28",
+  "last_checked": "2026-12-03",
+  "role": [
+    "engineering"
+  ],
+  "specialty": [
+    "platform"
+  ],
+  "level": [
+    "senior"
+  ],
+  "work": [
+    "hybrid"
+  ],
+  "type": [
+    "permanent"
+  ],
+  "region": [
+    "brazil"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "company": "Grupo Fácil",
+  "job_title": "Analista de Sistemas IA - Sênior",
+  "location": "Brazil",
+  "summary": "Evaluate AI tools and APIs and develop software using prompt engineering, retrieval-augmented generation and model tuning.",
+  "requirements": "Software engineering experience applying AI to business problems and proficiency in Python.",
+  "compensation": "Salary range not disclosed.",
+  "conditions": "Working hours unspecified.",
+  "source_url": "https://grupofacil.vagas.solides.com.br/vaga/960854",
+  "source_key": "solides:grupofacil:960854",
+  "published_on": "2026-12-01",
+  "last_checked": "2026-12-03",
+  "role": [
+    "engineering"
+  ],
+  "specialty": [
+    "ai-ml"
+  ],
+  "level": [
+    "senior"
+  ],
+  "work": [
+    "remote"
+  ],
+  "type": [
+    "unspecified"
+  ],
+  "region": [
+    "brazil"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "company": "Sicredi",
+  "job_title": "CAS | Especialista de Engenharia de Software - Foco em Risco de Crédito",
+  "location": "Brazil",
+  "summary": "Guide engineering decisions for credit risk systems and set standards for designing, testing and operating software.",
+  "requirements": "Backend Python development, REST API integration, AWS and experience maintaining critical services.",
+  "compensation": "Salary range not disclosed.",
+  "conditions": "The employer explicitly identifies technology positions as telework.",
+  "source_url": "https://sicredi.gupy.io/jobs/12910033",
+  "source_key": "gupy:sicredi:12910033",
+  "published_on": "2026-12-01",
+  "last_checked": "2026-12-03",
+  "role": [
+    "engineering"
+  ],
+  "specialty": [
+    "backend"
+  ],
+  "level": [
+    "unspecified"
+  ],
+  "work": [
+    "remote"
+  ],
+  "type": [
+    "permanent"
+  ],
+  "region": [
+    "brazil"
+  ]
+}

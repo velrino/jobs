@@ -1,0 +1,31 @@
+{
+  "company": "Experian",
+  "job_title": "Engenheiro(a) de Dados Sênior (Databricks)",
+  "location": "São Paulo, Brazil",
+  "summary": "Build and improve data ingestion for a modern Databricks data platform.",
+  "requirements": "Advanced Python and SQL, Databricks Workflows, Delta Lake and Spark Structured Streaming.",
+  "compensation": "Salary range not disclosed.",
+  "conditions": "Working hours unspecified.",
+  "source_url": "https://jobs.smartrecruiters.com/Experian/744000164552919-engenheiro-a-de-dados-senior-databricks-",
+  "source_key": "smartrecruiters:experian:744000164552919",
+  "published_on": "2026-12-01",
+  "last_checked": "2026-12-03",
+  "role": [
+    "data"
+  ],
+  "specialty": [
+    "unspecified"
+  ],
+  "level": [
+    "senior"
+  ],
+  "work": [
+    "hybrid"
+  ],
+  "type": [
+    "full-time"
+  ],
+  "region": [
+    "brazil"
+  ]
+}

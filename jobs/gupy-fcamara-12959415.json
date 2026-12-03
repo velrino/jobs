@@ -1,0 +1,31 @@
+{
+  "company": "FCamara",
+  "job_title": "Desenvolvedor(a) Back end .Net Sênior",
+  "location": "São Paulo, SP, Brazil",
+  "summary": "Build antifraud APIs and resilient workers that synchronize customer records and biometric data.",
+  "requirements": "C#, modern .NET, REST APIs, SQL Server modeling and MongoDB.",
+  "compensation": "Salary range not disclosed.",
+  "conditions": "Applications are scheduled to close on 2027-01-29.",
+  "source_url": "https://fcamara.gupy.io/jobs/12959415",
+  "source_key": "gupy:fcamara:12959415",
+  "published_on": "2026-11-30",
+  "last_checked": "2026-12-03",
+  "role": [
+    "engineering"
+  ],
+  "specialty": [
+    "backend"
+  ],
+  "level": [
+    "senior"
+  ],
+  "work": [
+    "hybrid"
+  ],
+  "type": [
+    "permanent"
+  ],
+  "region": [
+    "brazil"
+  ]
+}
